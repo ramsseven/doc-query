@@ -1,0 +1,10 @@
+{
+  "total_queries": 16,
+  "total_response_time": 457.38077306747437,
+  "avg_response_time": 28.59,
+  "total_input_tokens": 1419,
+  "total_output_tokens": 235,
+  "total_tokens": 1654,
+  "session_start": "2026-02-14T00:09:56.260917",
+  "last_query_time": "2026-02-15T00:03:58.561125"
+}
